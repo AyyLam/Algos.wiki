@@ -15,6 +15,8 @@ Generally, customers can only be alerted for a maximum of 5 failing consecutive 
 
 <img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/X6uOqnZl/Image%202020-04-08%20at%205.15.02%20PM.png?v=f8a35acdabef559b71d871220c52904c" width="600">
 
+
+## Solution
 Although this isn’t offered in the UI, it is possible to change this via our API. 
 
   Using the [Edit Monitor Details](https://docs.datadoghq.com/api/v1/monitors/#edit-a-monitor) endpoint, they’ll need to change the following query parameters: 
