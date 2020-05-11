@@ -39,7 +39,7 @@ Unlike the event stream, it’s possible to use both `AND` & `OR` in the search 
 Query: `events('priority:all "aks-agentpool-21451434-vmss000000" OR ( "STOP" AND "fraud-prevention-api" )').rollup('count').last('5m') > 25`
 
 
-<img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/6qu5mJpv/Image%202020-04-08%20at%204.50.56%20PM.png?v=24c9204a13abef7e71a0cab6a0ef4b80" width="1000">
+<img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/6qu5mJpv/Image%202020-04-08%20at%204.50.56%20PM.png?v=24c9204a13abef7e71a0cab6a0ef4b80" width="900">
 
 If we click on `28 events triggered for this event`, we'll be brought to the event stream where it'll try to use the same monitor query to return results. Because `AND` & `OR` logic doesn’t work properly here, the number doesn’t match with what's shown in the monitor notification. 
 
