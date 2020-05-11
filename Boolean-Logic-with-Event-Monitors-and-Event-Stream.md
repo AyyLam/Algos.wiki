@@ -2,6 +2,8 @@
 
 Event monitors allow users to be alerted based on a particular search query. You'll likely encounter customers using boolean logic (`AND`, `NOT`, `OR`) to filter really specific events in their search query. Logically, you'll use the Event Stream as a means of filtering your events before creating the monitor. Unfortunately this doesn't always line up with the full capabilities of the event monitor. In this KB, we'll go over specifics and caveats. 
 
+* [Event Stream](#event-stream)
+* [Event Monitor](#event-monitor)
 
 # Event Stream
 
