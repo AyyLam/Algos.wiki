@@ -20,8 +20,9 @@ curl -X PUT \
       "query": "\"postgres.can_connect\".over(\"host:abc\”).last(20).count_by_status()",
       "options": {"thresholds": {"critical": 20}}
 }' \
-"https://api.datadoghq.com/api/v1/monitor/<MONITOR_ID>” ```
-``` 
+"https://api.datadoghq.com/api/v1/monitor/<MONITOR_ID>” 
+```
+
 
 **Notes:**
 
