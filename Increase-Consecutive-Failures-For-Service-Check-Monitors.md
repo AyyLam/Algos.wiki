@@ -49,3 +49,8 @@ curl -X PUT \
 
 ### What if my customer asks what to put based on time? 
   In the case, the customer asks how many runs to put for X amount of minutes, this is dependent on how often the check runs. For integrations,  this is generally 15 seconds so if the customer desired 5 minutes of consecutive runs, it’ll be `300 seconds / 15 seconds` or `20` consecutive runs.   
+
+# Wiki
+Author: Anthony Lam   
+Category: KB/Monitors
+Date: 2019-5-10
