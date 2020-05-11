@@ -18,6 +18,7 @@ Here's an example:
 
 
 We have a feature request to enable both `AND` & `OR` usage:
+
 https://trello.com/c/piSug6gi/642-feature-request-be-able-to-use-and-with-or-logic-when-filtering-events?menu=filter&filter=label:Tier%200
 
 
@@ -25,7 +26,7 @@ https://trello.com/c/piSug6gi/642-feature-request-be-able-to-use-and-with-or-log
 
 When filtering for events in an event monitor, we'll support both string search and the use of `AND`, `OR`, and `NOT`. This is done in the search section below: 
 
-<img src="https://p-qKFgO2.t2.n0.cdn.getcloudapp.com/items/12uy7plp/Image%25202020-05-10%2520at%25208.47.50%2520PM.png?v=9d572271c66e741b66dc98cd8dc782de" width="400">
+<img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/12uy7plp/Image%202020-05-10%20at%208.47.50%20PM.png?v=9d572271c66e741b66dc98cd8dc782de" width="800">
 
 * **Note:** If the org ID is below `187256`, you’ll need to enable the `adv_event_queries` FF found [here](https://github.com/DataDog/consul-config/blob/master/datadog/us1.prod.dog/features/adv_event_queries)  
 
@@ -38,16 +39,18 @@ Unlike the event stream, it’s possible to use both `AND` & `OR` in the search 
 Query: `events('priority:all "aks-agentpool-21451434-vmss000000" OR ( "STOP" AND "fraud-prevention-api" )').rollup('count').last('5m') > 25`
 
 
-<img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/6qu5mJpv/Image%202020-04-08%20at%204.50.56%20PM.png?v=24c9204a13abef7e71a0cab6a0ef4b80" width="800">
+<img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/6qu5mJpv/Image%202020-04-08%20at%204.50.56%20PM.png?v=24c9204a13abef7e71a0cab6a0ef4b80" width="1000">
 
 If we click on `28 events triggered for this event`, we'll be brought to the event stream where it'll try to use the same monitor query to return results. Because `AND` & `OR` logic doesn’t work properly here, the number doesn’t match with what's shown in the monitor notification. 
 
 <img src="https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/xQuWPExp/Image%202020-04-08%20at%204.46.59%20PM.png?v=d1a24bc77619bf92d29b24bd1c6b454c" width="500">
 
-Based on testing, the monitor still works as intended and matches the query defined 
+However based on testing, the monitor still works as intended and matches the query defined in the monitor for alerting.
 
 
 # Wiki
 Author: Anthony Lam   
+
 Category: KB/Monitors
-Date: 2019-4-22
+
+Date: 2019-5-10
