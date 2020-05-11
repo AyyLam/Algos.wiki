@@ -23,7 +23,9 @@ https://trello.com/c/piSug6gi/642-feature-request-be-able-to-use-and-with-or-log
 
 # Event Monitor
 
-When filtering for events in an event monitor, we'll support both string search and the use of `AND`, `OR`, and `NOT`. 
+When filtering for events in an event monitor, we'll support both string search and the use of `AND`, `OR`, and `NOT`. This is done in the search section below: 
+
+<img src="https://p-qKFgO2.t2.n0.cdn.getcloudapp.com/items/12uy7plp/Image%25202020-05-10%2520at%25208.47.50%2520PM.png?v=9d572271c66e741b66dc98cd8dc782de" width="400">
 
 * **Note:** If the org ID is below `187256`, you’ll need to enable the `adv_event_queries` FF found [here](https://github.com/DataDog/consul-config/blob/master/datadog/us1.prod.dog/features/adv_event_queries)  
 
