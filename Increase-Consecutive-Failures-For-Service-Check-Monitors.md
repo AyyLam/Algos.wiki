@@ -36,7 +36,7 @@ curl -X PUT \
 -H "DD-API-KEY: <API_KEY>" \
 -H "DD-APPLICATION-KEY: <APP_KEY>" \
 -d '{
-      "query": "\"postgres.can_connect\".over(\"host:abc\”).last(20).count_by_status()",
+      "query": "\"postgres.can_connect\".over(\"host:abc\").last(20).count_by_status()",
       "options": {"thresholds": {"critical": 20}}
 }' \
 "https://api.datadoghq.com/api/v1/monitor/<MONITOR_ID>” 
@@ -51,6 +51,8 @@ curl -X PUT \
 
 ### What if my customer asks what to put based on time? 
   In the case, the customer asks how many runs to put for X amount of minutes, this is dependent on how often the check runs. For integrations,  this is generally 15 seconds so if the customer desired 5 minutes of consecutive runs, it’ll be `300 seconds / 15 seconds` or `20` consecutive runs.   
+
+**Note: A monitor's group isn't added if there aren't enough OKs or Criticals in a row. For a new group to be added, it must meet the `last` number required for OK or critical.
 
 # Wiki
 Author: Anthony Lam   
