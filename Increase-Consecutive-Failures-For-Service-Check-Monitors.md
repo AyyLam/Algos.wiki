@@ -42,11 +42,16 @@ curl -X PUT \
 "https://api.datadoghq.com/api/v1/monitor/<MONITOR_ID>” 
 ```
 
+**Resulting Query:**
+
+![](https://p-qkfgo2.t2.n0.cdn.getcloudapp.com/items/4guy6rPg/Image%202020-05-28%20at%206.04.22%20PM.png?v=ba41b906f545ae47eff4cc5533915990)
+
+
 **Notes:**
 
 * The above curl command will replace the entire threshold object. If there is a WARN or OK threshold, be sure to place it in the parameters. 
 * Any additional parameters defined in the original monitor settings will also need to be defined in the curl command
-* If the critical threshold doesn't match the value of `last(n)`, an error will show up similar to:
+* If the the value of `last(n)` doesn't match the critical threshold , an error will show up similar to:
 `{"errors":["Last field should be larger than or equal to max threshold defined in monitor options”]}`
 
 ### What if my customer asks what to put based on time? 
